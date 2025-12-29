@@ -1,0 +1,18 @@
+<h2> GNN Book House</h2>
+
+<form>
+    
+    <!--Design the form as per the requirement-->
+    
+<div>
+    <label>ISBN</label>
+    <select name="isbn" id="isbn" [(ngModel)]="isbn">
+        <option *ngFor="let b of books" [value]="b.isbn">{{b.isbn}}</option>
+    </select>
+</div>
+<div>
+    <label>Quantity</label>
+    <input type="number" name="quantity" id="quantity" [(ngModel)]="quantity">
+</div>
+<button type="button" id="update" (click)="updateQuantity()">Update</button>
+</form>
